@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Editor / OS
+*.swp
+.idea/
+.vscode/
+
+# Claude Code machine-local settings (keep launch.json, ignore local perms)
+.claude/settings.local.json

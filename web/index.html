@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<!-- SPDX-License-Identifier: MIT -->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Galdrastafur Builder</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="title">
+        <h1>Galdrastafur Builder</h1>
+        <p>Compose an Icelandic magical stave from its grammar — anchor · skeleton · terminals · repetition · enclosure</p>
+      </div>
+      <div class="actions">
+        <button id="randomize" class="btn">⚄ Randomize</button>
+        <button id="export-svg" class="btn ghost">Export SVG</button>
+        <button id="export-png" class="btn ghost">Export PNG</button>
+      </div>
+    </header>
+
+    <main class="layout">
+      <!-- Controls -->
+      <section class="panel controls">
+        <fieldset>
+          <legend>Preset staves</legend>
+          <label>Load a named stave
+            <select id="preset">
+              <option value="">— custom —</option>
+            </select>
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Spatial skeleton</legend>
+          <label>Structure
+            <select id="skeleton">
+              <option value="radial">Radial field</option>
+              <option value="cross">Cross (fourfold)</option>
+              <option value="vertical">Vertical axis</option>
+              <option value="bilateral">Bilateral gate</option>
+              <option value="grid">Grid / lattice</option>
+              <option value="ladder">Ladder / rungs</option>
+              <option value="bindrune">Bind-rune (textual)</option>
+            </select>
+          </label>
+          <label>Arms / spokes
+            <select id="arms">
+              <option value="4">4</option>
+              <option value="5">5</option>
+              <option value="6">6</option>
+              <option value="8">8</option>
+              <option value="12">12</option>
+            </select>
+          </label>
+          <label>Arm length <span class="val" id="armLength-range-val"></span>
+            <input id="armLength-range" type="range" min="90" max="175" step="1" />
+          </label>
+          <label>Length variation <span class="val" id="lengthJitter-range-val"></span>
+            <input id="lengthJitter-range" type="range" min="0" max="40" step="1" />
+          </label>
+          <label>Arm curve (radial) <span class="val" id="armCurve-range-val"></span>
+            <input id="armCurve-range" type="range" min="-40" max="40" step="1" />
+          </label>
+        </fieldset>
+
+        <fieldset id="bindrune-fieldset" style="display:none">
+          <legend>Bind-rune glyphs</legend>
+          <p class="hint-text">A vertical name-stave. Other skeleton/terminal controls don't apply here.</p>
+          <label>Glyph count <span class="val" id="runeCount-range-val"></span>
+            <input id="runeCount-range" type="range" min="1" max="7" step="1" />
+          </label>
+          <div id="bindrune-glyphs" class="per-arm"></div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Central anchor</legend>
+          <label>Type
+            <select id="anchor">
+              <option value="none">None</option>
+              <option value="dot">Dot •</option>
+              <option value="circle">Circle ○</option>
+              <option value="ring">Double ring ◎</option>
+              <option value="circled_cross">Circled cross ⊕</option>
+              <option value="cross">Cross +</option>
+              <option value="eye">Eye ⊙</option>
+            </select>
+          </label>
+          <label>Size <span class="val" id="anchorSize-range-val"></span>
+            <input id="anchorSize-range" type="range" min="6" max="34" step="1" />
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Terminal operators</legend>
+          <label>Mode
+            <select id="terminalMode">
+              <option value="uniform">Uniform — all arms the same</option>
+              <option value="varied">Varied — per arm</option>
+            </select>
+          </label>
+          <label id="terminal-uniform-row">Type
+            <select id="terminal">
+              <option value="none">None</option>
+              <option value="fork">Fork / trident</option>
+              <option value="hook">Hook</option>
+              <option value="crescent">Crescent / cup</option>
+              <option value="circle">Circle / loop</option>
+              <option value="spiral">Spiral / curl</option>
+              <option value="tines">Tines / comb</option>
+              <option value="crossbar">Crossbar / stop</option>
+              <option value="arrow">Arrow / point</option>
+            </select>
+          </label>
+          <div id="per-arm" class="per-arm" hidden></div>
+          <label>Orientation (hook / crescent)
+            <select id="hookDir">
+              <option value="out">Facing outward</option>
+              <option value="in">Facing inward</option>
+            </select>
+          </label>
+          <label>Size <span class="val" id="terminalSize-range-val"></span>
+            <input id="terminalSize-range" type="range" min="10" max="34" step="1" />
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Repetition &amp; enclosure</legend>
+          <label>Repetition
+            <select id="repeat">
+              <option value="none">None</option>
+              <option value="bars">Hash bars</option>
+            </select>
+          </label>
+          <label>Count <span class="val" id="repeatCount-range-val"></span>
+            <input id="repeatCount-range" type="range" min="1" max="5" step="1" />
+          </label>
+          <label>Enclosure
+            <select id="enclosure">
+              <option value="none">None</option>
+              <option value="circle">Circle</option>
+              <option value="double_ring">Double ring</option>
+              <option value="box">Box</option>
+              <option value="diamond">Diamond</option>
+              <option value="partial_ring">Partial ring</option>
+            </select>
+          </label>
+          <label>Concentric layers <span class="val" id="enclosureLayers-range-val"></span>
+            <input id="enclosureLayers-range" type="range" min="1" max="4" step="1" />
+          </label>
+          <label>Placement
+            <select id="enclosurePlace">
+              <option value="outer">Outer boundary</option>
+              <option value="inner">Inner hub (arms from edge)</option>
+            </select>
+          </label>
+          <label>Interior
+            <select id="enclosureFill">
+              <option value="none">None</option>
+              <option value="cross">Cross (X)</option>
+              <option value="hatch">Hatch</option>
+              <option value="crosshatch">Cross-hatch</option>
+            </select>
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Composition</legend>
+          <label>Companion figure
+            <select id="companionType">
+              <option value="none">None</option>
+              <option value="bindrune">Bind-rune (vertical)</option>
+              <option value="radial">Small radial</option>
+              <option value="box">Small box</option>
+              <option value="cross">Small cross</option>
+              <option value="copy">Copy of current</option>
+              <optgroup id="companionPresetGroup" label="From a preset"></optgroup>
+            </select>
+          </label>
+          <label>Companion side
+            <select id="companionSide">
+              <option value="right">Right</option>
+              <option value="left">Left</option>
+              <option value="bottom">Bottom</option>
+            </select>
+          </label>
+        </fieldset>
+      </section>
+
+      <!-- Stage -->
+      <section class="panel stage-wrap">
+        <div id="stage" class="stage" aria-label="rendered stave"></div>
+        <p id="preset-note" class="preset-note"></p>
+      </section>
+
+      <!-- Analysis -->
+      <section class="panel analysis-wrap">
+        <h2>Functional analysis</h2>
+        <p class="sub">Predicted from geometry using the structural grammar.</p>
+        <div id="analysis"></div>
+      </section>
+    </main>
+
+    <script type="module" src="js/app.js"></script>
+  </body>
+</html>

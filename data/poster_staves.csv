@@ -1,0 +1,50 @@
+row,name,translation,primary_type,diagrammatic_class,symmetry,notes
+1,Hulinshjálmur,Offers the power of invisibility,diagrammatic,enclosed_seal_table,radial,Concentric squares/rings with radiating snowflake arms
+1,Fiskistafur,Creates abundance while fishing,diagrammatic,enclosed_seal_table,radial,Central circle with hatched horizontal arms
+1,Vegvísir,The Viking compass; wayfinding,diagrammatic,radial_field,radial,Classic eightfold compass with differentiated arms
+1,Angurgapi,Prevents barrels from leaking,diagrammatic,enclosed_seal_table,radial,Circle enclosing a face with four radiating points
+1,Þjófastafur,Reveals the face of a thief,diagrammatic,radial_field,radial,Eightfold radial with X/hook terminals
+1,Draumstafur,Facilitates lucid dreaming,diagrammatic,radial_field,radial,Central circle with crossbar-capped arms
+1,Dýrbítsstafur,Protects livestock from foxes,diagrammatic,radial_field,radial,Sun disc with forked radiating arms
+2,Að fá stúlku,Secure the affections of the one you love,diagrammatic,bilateral_gate,bilateral,Horizontal axis with mirrored forked branches
+2,Dúnfaxi,Wins you a legal battle,diagrammatic,bilateral_gate,bilateral,A-frame with forked feet
+2,Innsigli Salómons,The Seal of Solomon; general protection,diagrammatic,enclosed_seal_table,radial,Circle enclosing a dense radial seal
+2,Ginfaxi,Wins you a wrestling match,hybrid,hybrid_diagram,bilateral,Vertical figure with looped branches; leans bind-rune
+2,Að loka þjóf inni í húsi,Locks a thief inside a house,diagrammatic,radial_field,radial,Eightfold radial with inward curl terminals
+2,Veiðistafur,Offers luck while fishing,diagrammatic,radial_field,radial,Radial with spiral/loop terminals on each arm
+2,Veldismagn,Enhances strength,diagrammatic,radial_field,radial,Radial snowflake with central arrow
+3,Þjófastafur,Wards off thieves,diagrammatic,enclosed_seal_table,bilateral,Lens/oval enclosure with crossing X and dots
+3,Hagall hinn minni,Offers protection against harmful magic,diagrammatic,bilateral_gate,bilateral,Bilateral spine with branched/forked arms
+3,Gapaldur,Wins you a wrestling match,diagrammatic,bilateral_gate,bilateral,Horizontal axis with crescent/branch ends
+3,Brýnslustafur,Helps a knife stay sharp,diagrammatic,grid_protocol,bilateral,Ladder/grid of bars with fork and E-hook ends
+3,Að fé verði tvílembt,Improves fertility of ewes,diagrammatic,enclosed_seal_table,bilateral,Box frame with loops on top and curled feet
+4,Ægishjálmur (var. 1),Helm of Awe; invincibility and power,diagrammatic,radial_field,radial,Eightfold snowflake with forked terminals
+4,Ægishjálmur (var. 2),Helm of Awe; invincibility and power,diagrammatic,radial_field,radial,Eightfold snowflake variant with branched arms
+4,Ægishjálmur (var. 3),Helm of Awe; invincibility and power,diagrammatic,radial_field,radial,Hash-cross helm with fork and hook arms
+4,Ægishjálmur (var. 4),Helm of Awe; invincibility and power,diagrammatic,radial_field,bilateral,Helm reduced to a forked-cap stave figure
+4,Ægishjálmur (var. 5),Helm of Awe; invincibility and power,diagrammatic,radial_field,radial,Small asterisk with crossbar and side hooks
+4,Ægishjálmur (var. 6),Helm of Awe; invincibility and power,diagrammatic,radial_field,radial,X-cross with a boxed centre (squared hub)
+4,Ægishjálmur (var. 7),Helm of Awe; invincibility and power,diagrammatic,radial_field,bilateral,Forked-cap stave figure variant
+4,Ægishjálmur (var. 8),Helm of Awe; invincibility and power,diagrammatic,radial_field,radial,Cross with circle/loop terminals
+4,Ægishjálmur (var. 9),Helm of Awe; invincibility and power,diagrammatic,radial_field,radial,Plain reduced cross/plus form
+5,Að vinna tafl,Wins you a game of chess,diagrammatic,radial_field,radial,Cross with crescent/cup terminals
+5,Að vinna í glímu,Wins you a wrestling match,diagrammatic,radial_field,radial,Sun disc with straight rays
+5,Að vinna þrætu,Makes you victorious in a quarrel,diagrammatic,relational_loop_pair,bilateral,Circle with three horizontal lines ending in dots
+5,Að vinna í spilum,Wins you a card game,diagrammatic,bilateral_gate,bilateral,Antler/Y figure on a vertical stem
+5,Að vinna í keppni,Offers competitive advantage,diagrammatic,radial_field,radial,Asterisk with hook terminals
+5,Að vinna þrætu,Offers competitive advantage,diagrammatic,hybrid_diagram,bilateral,Stave figure with a boxed element and curls
+5,Lukkuhringur,Ring of luck,diagrammatic,grid_protocol,bilateral,Lattice of horizontal lines with loop/ring ends
+6,Ástarstafur,Secures your love interest,diagrammatic,enclosed_seal_table,bilateral,"Diamond seal with heart, cross and loops"
+6,Freyr,"Invokes Freyr, Norse god of fertility and hunting",textual_formulaic,not_diagrammatic,bilateral,Vertical bind-rune encoding the name Freyr
+6,Fjölnir,"Invokes Fjölnir, Norse god of poetry and wisdom",textual_formulaic,not_diagrammatic,bilateral,Vertical bind-rune with looped head and side arm
+6,Fengur,Increases wealth,textual_formulaic,not_diagrammatic,bilateral,Vertical bind-rune with looped head
+6,Þundur,Protects against darkness,textual_formulaic,not_diagrammatic,bilateral,Vertical bind-rune with stacked crossbars
+6,Þekkur,Helps one form friendships,textual_formulaic,not_diagrammatic,bilateral,Vertical bind-rune with forked head and curl
+6,Þrumur,Affords protection against vermin,textual_formulaic,not_diagrammatic,bilateral,Vertical bind-rune with looped branches
+6,Kaupaloki,To prosper in trade and business,diagrammatic,relational_loop_pair,bilateral,Spine with arms arching to rings; paired loops
+7,Lásastafur,Breaks a lock open,diagrammatic,grid_protocol,bilateral,Boxed grid with internal circles and hook ends
+7,Þagnarstafur,Helps keep a secret safe,diagrammatic,enclosed_seal_table,radial,"Square seal with diagonal X, hatching and curls"
+7,Dreprún,Kills an enemy's cattle,hybrid,hybrid_diagram,asymmetric,Folded box/arc grid beside a bind-rune-like figure
+7,Að fótbrjóta hest,Breaks a horse's leg,diagrammatic,bilateral_gate,bilateral,Horizontal axis with stalked rings and crossbars
+7,Gegn illum sendingum,Wards off demons,diagrammatic,radial_field,radial,Cross/radial helm with crossbar arms
+7,Að sjá þjóf,Unveils the face of a thief,diagrammatic,radial_field,radial,Sun face with forked radiating arms
